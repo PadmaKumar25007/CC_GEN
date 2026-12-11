@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Global styles. Tailwind v4 reads utilities directly in JSX;
+   component/page-specific styling lives next to its component. */
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}

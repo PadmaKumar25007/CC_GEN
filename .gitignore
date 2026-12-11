@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+ai-service/venv/
+ai-service/.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment (keep .env.example files committed)
+.env
+.env.local
+frontend/.env
+backend/.env
+ai-service/.env
+!.env.example
+!**/.env.example
+
+# Local storage: uploads, generated media, database, exports — never commit
+storage/uploads/*
+storage/audio/*
+storage/captions/*
+storage/exports/*
+storage/database/*
+!storage/**/.gitkeep
+
+# Build output
+frontend/dist/
+backend/dist/
+
+# AI model weights
+*.bin
+*.gguf
+*.safetensors
+*.pth
+*.pt
+models/
+
+# Logs & OS/editor noise
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+# CC GEN AI Service — Phase 1 (foundation only)
+# AI model dependencies (faster-whisper, IndicXlit, IndicTrans2) are
+# intentionally NOT included yet. They will be added, with verified
+# versions/licenses, when the speech pipeline phase begins.
+fastapi>=0.115.0
+uvicorn[standard]>=0.34.0
+python-dotenv>=1.0.0
